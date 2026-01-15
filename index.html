@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anuja Deshmukh | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo" onclick="showSection('home')">
+    Anuja<span>.</span>
+  </div>
+
+  <div class="nav-links">
+    <a class="active" onclick="showSection('home')">Home</a>
+    <a onclick="showSection('about')">About</a>
+    <a onclick="showSection('skills')">Skills</a>
+    <a onclick="showSection('education')">Education</a>
+    <a onclick="showSection('projects')">Projects</a>
+  </div>
+
+  <div class="social">
+    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+    <a href="https://github.com" target="_blank">GitHub</a>
+  </div>
+</nav>
+
+<!-- HOME -->
+<!-- HOME -->
+<section id="home" class="page-section active">
+  <div class="home-content">
+
+    <!-- TEXT -->
+    <div class="home-text">
+      <h1>
+        Hi, I'm <span>Anuja Deshmukh</span>
+      </h1>
+
+      <h3 class="home-role">
+        Aspiring Full Stack Java Developer
+      </h3>
+
+      <p class="home-desc">
+        Computer Science graduate (2025) passionate about building
+        modern, responsive web applications using Java and web technologies.
+      </p>
+
+      <p class="home-desc">
+        Skilled in Java, Spring Boot, HTML, CSS and JavaScript,
+        with a strong interest in full stack development.
+      </p>
+
+      <!-- ACTION BUTTONS -->
+      <div class="home-actions">
+        <button class="btn" onclick="showSection('projects')">
+          View Projects
+        </button>
+
+        <button class="btn outline" onclick="showSection('about')">
+          About Me
+        </button>
+
+        <a href="Anuja_Resume12 (2).pdf" target="_blank" class="btn outline">
+          View Resume
+        </a>
+      </div>
+    </div>
+
+    <!-- IMAGE -->
+    <div class="home-image">
+      <img
+        src="https://i.pinimg.com/736x/22/63/7d/22637db678f708fce961ed3a0ab29556.jpg"
+        alt="Anuja Deshmukh"
+      >
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="page-section">
+  <div class="section">
+    <h2>About Me</h2>
+
+    <div class="about-card">
+      <p>
+        I am <strong>Anuja Deshmukh</strong>, a Computer Science graduate
+        (B.Tech – 2025) with a strong interest in
+        <strong>Java Full Stack Development</strong>.
+      </p>
+
+      <p>
+        I have hands-on experience with
+        <strong>HTML, CSS, JavaScript, Core Java, Spring Boot,
+        Hibernate/JPA, JDBC, SQL</strong> and Manual Testing.
+      </p>
+
+      <p>
+        I enjoy building responsive web applications and working on
+        real-world projects. I am continuously learning new technologies
+        to improve my problem-solving and development skills.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="page-section">
+  <div class="section">
+    <h2 class="section-title">Skills</h2>
+    <p class="section-subtitle">
+      Technologies and tools I work with
+    </p>
+
+    <div class="skills-container">
+
+      <div class="skill-category">
+        <h3>Frontend</h3>
+        <div class="skills">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Backend</h3>
+        <div class="skills">
+          <span>Core Java</span>
+          <span>Spring Boot</span>
+          <span>Hibernate / JPA</span>
+          <span>JDBC</span>
+          <span>Servlet</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Database & Testing</h3>
+        <div class="skills">
+          <span>SQL</span>
+          <span>Manual Testing</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- EDUCATION -->
+<section id="education" class="page-section">
+  <div class="section">
+    <h2 class="section-title">Education</h2>
+    <p class="section-subtitle">
+      My academic background
+    </p>
+
+    <div class="education-wrapper">
+      <div class="education-card">
+        <div class="edu-badge">🎓</div>
+
+        <h3>B.Tech – Computer Science</h3>
+        <p class="edu-college">
+          Vilasrao Deshmukh Foundation Group of Institutions, Latur
+        </p>
+
+        <span class="edu-year">2021 – 2025</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="page-section">
+  <div class="section">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+      <div class="project-card">
+        <img src="https://i.pinimg.com/736x/2f/c4/65/2fc4652a21d54e5041aa9e31b9f9b814.jpg" alt="Car Price Prediction">
+        <h3>Resale Car Price Prediction</h3>
+
+        <p class="project-desc">
+          A machine learning based system that predicts the resale price
+          of cars using historical data and multiple features.
+        </p>
+
+        <ul class="project-points">
+          <li>Data preprocessing & feature selection</li>
+          <li>Model training and evaluation</li>
+          <li>User-friendly prediction interface</li>
+        </ul>
+
+        <p class="tech">
+          <strong>Technologies:</strong> Python, Machine Learning
+        </p>
+      </div>
+
+      <div class="project-card">
+        <img src="https://i.pinimg.com/736x/49/59/0a/49590a54698d48ac5538a956da14c92e.jpg" alt="Hotel Management">
+        <h3>Hotel Management E-Commerce</h3>
+
+        <p class="project-desc">
+          A web-based e-commerce platform for hotel services, bookings
+          and customer management.
+        </p>
+
+        <ul class="project-points">
+          <li>Service listing and booking system</li>
+          <li>Responsive UI for users</li>
+          <li>Backend integration concepts</li>
+        </ul>
+
+        <p class="tech">
+          <strong>Technologies:</strong> HTML, CSS, JavaScript, Java
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer onclick="goHomeFromFooter()">
+  © 2025 <strong>Anuja Deshmukh</strong>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
